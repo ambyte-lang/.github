@@ -28,7 +28,7 @@ Together, these principles establish a foundation for computation whose authorit
 
 Even a minimal Ambyte program declares its types, bounds, dependencies, operational profile, computational budget, and preconditions up front.
 
-```ambyte
+```graphql
 package examples.hello@1;
 
 use lawpack hello.optics@1 digest "sha256:..." as hello;

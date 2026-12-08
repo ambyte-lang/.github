@@ -107,7 +107,7 @@ Ambyte sits within a broader ecosystem of specifications, execution targets, and
 
 Ambyte is experimental, open-source, and under active development.
 
-Explore the intersection of programming languages, formal methods, deterministic computation, and distributed systems. If any of those things excite you, we'd love to hear from you.
+If you like programming languages, formal methods, deterministic computation, and distributed systems, then have we got the project for you!
 
 Bring your questions. Bring your ideas. Challenge our assumptions. You don't need a research background to participate.
 
